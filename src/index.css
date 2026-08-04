@@ -1,0 +1,121 @@
+@import "tailwindcss";
+
+@layer utilities {
+  .font-montserrat {
+    font-family: 'Montserrat', sans-serif;
+  }
+  .font-cormorant {
+    font-family: 'Cormorant Garamond', serif;
+  }
+  .font-cinzel-dec {
+    font-family: 'Cinzel Decorative', serif;
+  }
+  .font-cinzel {
+    font-family: 'Cinzel', serif;
+  }
+  .font-alex-brush {
+    font-family: 'Alex Brush', cursive;
+  }
+}
+
+/* Emerald & Gold Luxury Theme Variables & Helpers */
+.theme-emerald-gold {
+  --color-bg: #F9F8F3;
+  --color-primary: #0F382C;
+  --color-primary-hover: #0a261e;
+  --color-accent: #D4AF37;
+  --color-accent-light: #F4E8C1;
+  --color-card-bg: #FFFFFF;
+  --color-border-gold: #E6D5AC;
+  --color-text-main: #0F382C;
+  --color-text-muted: #4A635B;
+}
+
+/* Luxury White Card with Gold Border */
+.emerald-card {
+  background-color: #FFFFFF;
+  border-radius: 20px;
+  border: 1px solid #E6D5AC;
+  box-shadow: 0 10px 30px -10px rgba(15, 56, 44, 0.08), 0 4px 12px rgba(212, 175, 55, 0.12);
+}
+
+.gold-border {
+  border: 1px solid #E6D5AC;
+}
+
+.emerald-border {
+  border: 1.5px solid rgba(15, 56, 44, 0.25);
+}
+
+.emerald-btn {
+  background: linear-gradient(135deg, #0F382C 0%, #174E3E 100%);
+  color: #FFFFFF;
+  font-weight: 600;
+  box-shadow: 0 4px 15px rgba(15, 56, 44, 0.25);
+  transition: all 0.3s ease;
+}
+
+.emerald-btn:hover {
+  background: linear-gradient(135deg, #164a3b 0%, #0F382C 100%);
+  box-shadow: 0 6px 20px rgba(15, 56, 44, 0.4);
+  transform: translateY(-1px);
+}
+
+.gold-btn {
+  background: linear-gradient(135deg, #E5C358 0%, #D4AF37 50%, #B89223 100%);
+  color: #0F382C;
+  font-weight: 700;
+  box-shadow: 0 4px 15px rgba(212, 175, 55, 0.3);
+  transition: all 0.3s ease;
+}
+
+.gold-btn:hover {
+  background: linear-gradient(135deg, #f0d06a 0%, #E5C358 50%, #C8A02A 100%);
+  box-shadow: 0 6px 20px rgba(212, 175, 55, 0.45);
+  transform: translateY(-1px);
+}
+
+.gold-gradient-text {
+  background: linear-gradient(135deg, #B89223 0%, #D4AF37 50%, #9A7B1C 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.emerald-gradient-text {
+  background: linear-gradient(135deg, #0F382C 0%, #185241 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Custom Arch shape frame for Wedding Invitation cards */
+.arch-frame {
+  border-top-left-radius: 120px;
+  border-top-right-radius: 120px;
+  border-bottom-left-radius: 20px;
+  border-bottom-right-radius: 20px;
+}
+
+.arch-image {
+  border-top-left-radius: 110px;
+  border-top-right-radius: 110px;
+  border-bottom-left-radius: 16px;
+  border-bottom-right-radius: 16px;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #F9F8F3;
+}
+::-webkit-scrollbar-thumb {
+  background: #D4AF37;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #0F382C;
+}
+
+
+

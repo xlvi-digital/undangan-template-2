@@ -1,0 +1,6 @@
+{
+  "name": "Undangan Pernikahan Aditya & Melati",
+  "description": "Undangan Pernikahan Digital Elegan dengan Tema Gold Dark Navy, Countdown, Music, Gallery, Love Story, Map & Buku Tamu RSVP",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
