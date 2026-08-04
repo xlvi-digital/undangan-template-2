@@ -5,7 +5,7 @@ import { defineConfig } from "vite";
 
 export default defineConfig(() => {
   return {
-    base: "/undangan-template-1/",
+    base: "/undangan-template-2/",
     plugins: [react(), tailwindcss()],
     resolve: {
       alias: {
